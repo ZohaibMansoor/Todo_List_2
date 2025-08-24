@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title> Todo List with Local Storage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="todo-container">
+    <h2>✨ My To-Do List ✨</h2>
+    
+    <div class="input-group">
+      <input type="text" id="todo" placeholder="Enter your task...">
+      <button id="add-btn" onclick="addTodo()">Add</button>
+      <button id="update-btn" onclick="updateTodo()" style="display:none">Update</button>
+    </div>
+
+    <ul id="todo-list"></ul>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
